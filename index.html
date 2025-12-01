@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Engagement Celebration</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Settings Panel -->
+    <nav class="settings">
+        <select id="languageSwitcher">
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+        </select>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content animate__animated animate__fadeIn">
+            <h1 data-i18n="engagement_header">We invite you to attend our engagement party</h1>
+            <figure>
+                <img src="./images/invitation.jpg" alt="invitation image">
+            </figure>
+            <p data-i18n="engagement_paragraph">Join us as we celebrate our engagement with friends and family. Your
+                presence will make our special day even more memorable.</p>
+        </div>
+    </header>
+
+    <!-- Countdown Timer -->
+    <section class="countdown animate__animated animate__fadeInUp">
+        <h2 data-i18n="countdown_title">Countdown to Our Special Day</h2>
+        <div class="countdown-container">
+            <div class="countdown-box">
+                <div class="countdown-value" id="days">00</div>
+                <div class="countdown-label" data-i18n="days">Days</div>
+            </div>
+            <div class="countdown-box">
+                <div class="countdown-value" id="hours">00</div>
+                <div class="countdown-label" data-i18n="hours">Hours</div>
+            </div>
+            <div class="countdown-box">
+                <div class="countdown-value" id="minutes">00</div>
+                <div class="countdown-label" data-i18n="minutes">Minutes</div>
+            </div>
+            <div class="countdown-box">
+                <div class="countdown-value" id="seconds">00</div>
+                <div class="countdown-label" data-i18n="seconds">Seconds</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="content-section">
+            <div class="invitation-card">
+                <h2 data-i18n="invitation_details">Invitation Details</h2>
+                <p data-i18n="invitation_text">We are thrilled to invite you to share in the joy of our engagement. This
+                    celebration marks the beginning of our journey together, and we would be honored to have you with
+                    us.</p>
+
+                <div class="invitation-details">
+                    <div class="detail-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span><strong data-i18n="date_label">Date:</strong> <span data-i18n="date_value">Friday,
+                                December 19, 2025</span></span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <span><strong data-i18n="time_label">Time:</strong> <span data-i18n="time_value">7:00 PM
+                                onwards</span></span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span><strong data-i18n="venue_label">Venue:</strong> <span data-i18n="venue_value">Laylat
+                                Al-Omr Hall for Parties</span></span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-utensils"></i>
+                        <span><strong data-i18n="dress_code_label">Dress Code:</strong> <span
+                                data-i18n="dress_code_value">Semi-formal / Traditional</span></span>
+                    </div>
+                </div>
+
+                <p data-i18n="additional_info" style="margin-top: 20px; font-style: italic;">Kindly RSVP by December 10,
+                    2025 to help us with arrangements.</p>
+            </div>
+
+            <div class="invitation-image">
+                <img src="./images/img (2).jpg" alt="Engagement Celebration">
+            </div>
+        </div>
+    </div>
+
+    <!-- Map Section -->
+    <section class="map-section animate__animated animate__fadeInUp">
+        <h2 data-i18n="location_title">Event Location</h2>
+        <div class="map-container">
+            <div class="map-frame">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3450.368757726329!2d31.337145123671732!3d30.1408714748752!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145815ab3fc39d23%3A0x99fdfa9750c32d07!2z2YLYp9i52Kkg2YTZitmE2Kkg2KfZhNi52YXYsSDZhNmE2K3ZgdmE2KfYqg!5e0!3m2!1sar!2seg!4v1764623201700!5m2!1sar!2seg"
+                    style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Marquee -->
+    <div class="marquee-container">
+        <div class="scrolling">
+            <div class="box">
+                <img src="./images/img (1).jpg" alt="Our Photo">
+            </div>
+            <div class="box">
+                <img src="./images/img (3).jpg" alt="Our Photo">
+            </div>
+            <div class="box">
+                <img src="./images/img (4).jpg" alt="Our Photo">
+            </div>
+            <div class="box">
+                <img src="./images/img (6).jpg" alt="Our Photo">
+            </div>
+            <div class="box">
+                <img src="./images/img (7).jpg" alt="Our Photo">
+            </div>
+            <div class="box">
+                <img src="./images/img (8).jpg" alt="Our Photo">
+            </div>
+            <div class="box">
+                <img src="./images/img (1).jpg" alt="Our Photo">
+            </div>
+            <div class="box">
+                <img src="./images/img (3).jpg" alt="Our Photo">
+            </div>
+            <div class="box">
+                <img src="./images/img (9).jpg" alt="Our Photo">
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="animate__animated animate__fadeInUp">
+        <div class="footer-names">Ibrahim & Roaa</div>
+        <div class="footer-text" data-i18n="footer_text">With love and gratitude, we look forward to celebrating with
+            you!</div>
+        <div class="footer-text" style="margin-top: 10px; font-size: 1rem;" data-i18n="contact_info">For any inquiries,
+            please contact us at: 01128467654</div>
+    </footer>
+    <script src="./main.js"></script>
+</body>
+
+</html>
