@@ -57,7 +57,7 @@ const resources = {
 
 // Initialize i18next
 const i18next = {
-    language: localStorage.getItem("lang") || "en",
+    language: localStorage.getItem("lang") || "ar",
     t: function (key) {
         const lang = this.language;
         return resources[lang]?.translation[key] || key;
@@ -81,7 +81,8 @@ const secondsElement = document.getElementById('seconds');
 // Initialize
 document.addEventListener("DOMContentLoaded", function () {
     // Set initial language
-    i18next.language = localStorage.getItem("lang") || "en";
+    localStorage.clear();
+    i18next.language = localStorage.getItem("lang") || "ar";
     languageSwitcher.value = i18next.language;
 
     // Update content
